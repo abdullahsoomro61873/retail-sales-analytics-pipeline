@@ -1,0 +1,851 @@
+transaction_id,transaction_date,model_name,quantity,amount,sales_channel,currency,amount_pkr
+API-00001,2026-01-15,Samsung Galaxy A36,1,340.95,online_platform,USD,95466.0
+API-00002,2026-01-15,Samsung Galaxy S25 Ultra,1,1206.59,online_platform,USD,337845.2
+API-00003,2026-03-30,Samsung Galaxy S25,1,883.29,online_platform,USD,247321.2
+API-00004,2026-02-21,iPhone 16 Pro,1,1021.29,online_platform,USD,285961.2
+API-00005,2026-02-13,iPhone 16 Pro,1,1027.32,online_platform,USD,287649.6
+API-00006,2026-01-09,iPhone 16,1,805.67,online_platform,USD,225587.6
+API-00007,2026-03-22,Samsung Galaxy A56,1,461.59,online_platform,USD,129245.2
+API-00008,2026-01-13,Samsung Galaxy A56,1,449.18,online_platform,USD,125770.4
+API-00009,2026-02-03,OnePlus 13,1,917.79,online_platform,USD,256981.2
+API-00010,2026-03-29,Google Pixel 9,1,746.18,online_platform,USD,208930.4
+API-00011,2026-03-25,Samsung Galaxy S25,1,871.18,online_platform,USD,243930.4
+API-00012,2026-02-28,Samsung Galaxy A56,1,453.24,online_platform,USD,126907.2
+API-00013,2026-02-28,iPhone 16,1,831.58,online_platform,USD,232842.4
+API-00014,2026-03-20,iPhone 16 Pro Max,3,3692.05,online_platform,USD,1033774.0
+API-00015,2026-01-21,Google Pixel 9,1,720.56,online_platform,USD,201756.8
+API-00016,2026-03-19,Google Pixel 9 Pro,1,961.16,online_platform,USD,269124.8
+API-00017,2026-02-15,iPhone 16,3,2412.19,online_platform,USD,675413.2
+API-00018,2026-01-15,Samsung Galaxy A36,1,359.47,online_platform,USD,100651.6
+API-00019,2026-02-25,iPhone 16,1,816.69,online_platform,USD,228673.2
+API-00020,2026-01-19,iPhone 16 Pro,1,974.36,online_platform,USD,272820.8
+API-00021,2026-03-21,iPhone 16,2,1619.13,online_platform,USD,453356.4
+API-00022,2026-01-10,OnePlus 13,1,864.49,online_platform,USD,242057.2
+API-00023,2026-03-22,Samsung Galaxy A56,1,456.42,online_platform,USD,127797.6
+API-00024,2026-01-08,Google Pixel 9,3,2210.29,online_platform,USD,618881.2
+API-00025,2026-01-09,OnePlus 13,1,935.75,online_platform,USD,262010.0
+API-00026,2026-02-12,iPhone 16 Pro Max,1,1204.45,online_platform,USD,337246.0
+API-00027,2026-02-08,Samsung Galaxy A36,1,347.23,online_platform,USD,97224.4
+API-00028,2026-02-27,Samsung Galaxy A56,2,869.24,online_platform,USD,243387.2
+API-00029,2026-03-26,Samsung Galaxy A56,2,873.53,online_platform,USD,244588.4
+API-00030,2026-02-14,OnePlus 13,1,929.66,online_platform,USD,260304.8
+API-00031,2026-01-18,Samsung Galaxy S25,2,1669.89,online_platform,USD,467569.2
+API-00032,2026-02-01,Samsung Galaxy A36,2,673.94,online_platform,USD,188703.2
+API-00033,2026-03-06,Samsung Galaxy A56,1,441.78,online_platform,USD,123698.4
+API-00034,2026-02-27,Samsung Galaxy A36,1,343.0,online_platform,USD,96040.0
+API-00035,2026-03-09,Samsung Galaxy A56,1,436.06,online_platform,USD,122096.8
+API-00036,2026-01-19,OnePlus 13,2,1858.93,online_platform,USD,520500.4
+API-00037,2026-03-23,Samsung Galaxy S25,2,1724.93,online_platform,USD,482980.4
+API-00038,2026-03-22,Google Pixel 9,1,764.54,online_platform,USD,214071.2
+API-00039,2026-01-29,iPhone 16 Pro,1,972.51,online_platform,USD,272302.8
+API-00040,2026-02-12,Samsung Galaxy S25,3,2511.49,online_platform,USD,703217.2
+API-00041,2026-01-17,Samsung Galaxy A36,1,340.66,online_platform,USD,95384.8
+API-00042,2026-01-13,iPhone 16,1,793.05,online_platform,USD,222054.0
+API-00043,2026-02-09,Samsung Galaxy A36,1,347.28,online_platform,USD,97238.4
+API-00044,2026-01-21,Samsung Galaxy A56,1,456.44,online_platform,USD,127803.2
+API-00045,2026-03-17,iPhone 16 Pro,1,1034.97,online_platform,USD,289791.6
+API-00046,2026-02-06,OnePlus 13,1,865.17,online_platform,USD,242247.6
+API-00047,2026-01-03,Google Pixel 9,1,729.95,online_platform,USD,204386.0
+API-00048,2026-01-21,Samsung Galaxy S25 Ultra,1,1238.03,online_platform,USD,346648.4
+API-00049,2026-02-18,iPhone 16 Pro,1,1026.1,online_platform,USD,287308.0
+API-00050,2026-01-20,Samsung Galaxy A56,1,442.78,online_platform,USD,123978.4
+API-00051,2026-01-21,Google Pixel 9,1,759.6,online_platform,USD,212688.0
+API-00052,2026-02-27,Samsung Galaxy S25 Ultra,1,1239.71,online_platform,USD,347118.8
+API-00053,2026-02-08,Samsung Galaxy A36,1,355.28,online_platform,USD,99478.4
+API-00054,2026-02-18,Google Pixel 9 Pro,1,948.52,online_platform,USD,265585.6
+API-00055,2026-03-16,Samsung Galaxy S25,1,829.14,online_platform,USD,232159.2
+API-00056,2026-03-24,Google Pixel 9,1,766.49,online_platform,USD,214617.2
+API-00057,2026-02-24,Samsung Galaxy A56,1,447.46,online_platform,USD,125288.8
+API-00058,2026-03-31,Samsung Galaxy S25,1,845.72,online_platform,USD,236801.6
+API-00059,2026-02-08,Samsung Galaxy S25,1,817.32,online_platform,USD,228849.6
+API-00060,2026-03-28,Google Pixel 9,1,739.45,online_platform,USD,207046.0
+API-00061,2026-02-13,iPhone 16 Pro,2,1990.98,online_platform,USD,557474.4
+API-00062,2026-01-07,OnePlus 13,1,885.05,online_platform,USD,247814.0
+API-00063,2026-02-13,iPhone 16 Pro,1,1026.74,online_platform,USD,287487.2
+API-00064,2026-01-08,Samsung Galaxy S25,1,870.23,online_platform,USD,243664.4
+API-00065,2026-01-10,Samsung Galaxy A36,2,689.35,online_platform,USD,193018.0
+API-00066,2026-01-08,Samsung Galaxy S25,1,876.53,online_platform,USD,245428.4
+API-00067,2026-01-07,Samsung Galaxy A36,1,337.53,online_platform,USD,94508.4
+API-00068,2026-02-13,iPhone 16,1,821.3,online_platform,USD,229964.0
+API-00069,2026-02-12,Samsung Galaxy A36,2,697.14,online_platform,USD,195199.2
+API-00070,2026-03-04,Google Pixel 9 Pro,1,914.28,online_platform,USD,255998.4
+API-00071,2026-03-13,Samsung Galaxy S25,1,859.43,online_platform,USD,240640.4
+API-00072,2026-01-29,Samsung Galaxy S25,1,858.91,online_platform,USD,240494.8
+API-00073,2026-03-30,iPhone 16,1,771.43,online_platform,USD,216000.4
+API-00074,2026-03-08,Samsung Galaxy A36,2,709.68,online_platform,USD,198710.4
+API-00075,2026-03-10,OnePlus 13,3,2673.86,online_platform,USD,748680.8
+API-00076,2026-01-18,iPhone 16 Pro,1,976.62,online_platform,USD,273453.6
+API-00077,2026-01-30,Samsung Galaxy A56,1,461.05,online_platform,USD,129094.0
+API-00078,2026-03-21,OnePlus 13,1,900.81,online_platform,USD,252226.8
+API-00079,2026-01-26,iPhone 16 Pro,1,993.73,online_platform,USD,278244.4
+API-00080,2026-01-18,iPhone 16 Pro,1,961.1,online_platform,USD,269108.0
+API-00081,2026-03-14,Samsung Galaxy A56,1,443.49,online_platform,USD,124177.2
+API-00082,2026-01-06,Samsung Galaxy A56,2,892.13,online_platform,USD,249796.4
+API-00083,2026-02-03,Samsung Galaxy A36,1,352.46,online_platform,USD,98688.8
+API-00084,2026-03-04,Samsung Galaxy S25 Ultra,1,1220.5,online_platform,USD,341740.0
+API-00085,2026-02-09,iPhone 16 Pro,2,1958.71,online_platform,USD,548438.8
+API-00086,2026-03-09,Google Pixel 9,1,774.41,online_platform,USD,216834.8
+API-00087,2026-01-25,Samsung Galaxy A36,1,349.72,online_platform,USD,97921.6
+API-00088,2026-03-28,Samsung Galaxy A56,2,880.33,online_platform,USD,246492.4
+API-00089,2026-03-10,Samsung Galaxy S25 Ultra,1,1160.28,online_platform,USD,324878.4
+API-00090,2026-03-20,OnePlus 13,1,881.31,online_platform,USD,246766.8
+API-00091,2026-01-26,Google Pixel 9,1,749.11,online_platform,USD,209750.8
+API-00092,2026-01-19,OnePlus 13,1,935.27,online_platform,USD,261875.6
+API-00093,2026-03-12,Samsung Galaxy A56,1,454.21,online_platform,USD,127178.8
+API-00094,2026-02-04,Samsung Galaxy A56,1,434.81,online_platform,USD,121746.8
+API-00095,2026-03-12,Samsung Galaxy S25,1,839.7,online_platform,USD,235116.0
+API-00096,2026-03-23,Samsung Galaxy S25,1,883.39,online_platform,USD,247349.2
+API-00097,2026-03-28,Google Pixel 9 Pro,1,984.5,online_platform,USD,275660.0
+API-00098,2026-03-04,Samsung Galaxy S25,1,865.63,online_platform,USD,242376.4
+API-00099,2026-02-03,OnePlus 13,1,903.32,online_platform,USD,252929.6
+API-00100,2026-03-24,Samsung Galaxy S25,1,863.68,online_platform,USD,241830.4
+API-00101,2026-02-28,Samsung Galaxy S25,1,858.7,online_platform,USD,240436.0
+API-00102,2026-01-04,Samsung Galaxy A56,1,433.17,online_platform,USD,121287.6
+API-00103,2026-02-24,Samsung Galaxy S25 Ultra,1,1179.34,online_platform,USD,330215.2
+API-00104,2026-01-02,Samsung Galaxy A36,2,694.97,online_platform,USD,194591.6
+API-00105,2026-03-23,iPhone 16 Pro Max,1,1196.93,online_platform,USD,335140.4
+API-00106,2026-02-01,Samsung Galaxy A36,1,341.36,online_platform,USD,95580.8
+API-00107,2026-01-03,iPhone 16 Pro,1,972.2,online_platform,USD,272216.0
+API-00108,2026-03-08,iPhone 16 Pro Max,1,1189.4,online_platform,USD,333032.0
+API-00109,2026-02-24,iPhone 16,1,786.23,online_platform,USD,220144.4
+API-00110,2026-01-13,iPhone 16 Pro,2,1974.55,online_platform,USD,552874.0
+API-00111,2026-03-27,Google Pixel 9,1,727.09,online_platform,USD,203585.2
+API-00112,2026-03-07,OnePlus 13,1,930.14,online_platform,USD,260439.2
+API-00113,2026-01-07,Samsung Galaxy S25,1,863.23,online_platform,USD,241704.4
+API-00114,2026-02-02,Samsung Galaxy S25,1,858.82,online_platform,USD,240469.6
+API-00115,2026-01-26,Samsung Galaxy A56,2,900.74,online_platform,USD,252207.2
+API-00116,2026-01-31,Samsung Galaxy S25,1,845.28,online_platform,USD,236678.4
+API-00117,2026-02-28,Samsung Galaxy S25,1,841.25,online_platform,USD,235550.0
+API-00118,2026-01-27,Google Pixel 9,2,1483.37,online_platform,USD,415343.6
+API-00119,2026-03-24,Samsung Galaxy S25,1,821.53,online_platform,USD,230028.4
+API-00120,2026-02-04,Samsung Galaxy S25,1,862.81,online_platform,USD,241586.8
+API-00121,2026-02-26,Samsung Galaxy A36,1,356.64,online_platform,USD,99859.2
+API-00122,2026-03-01,iPhone 16,1,777.74,online_platform,USD,217767.2
+API-00123,2026-02-13,iPhone 16,1,825.92,online_platform,USD,231257.6
+API-00124,2026-03-13,iPhone 16 Pro Max,1,1216.43,online_platform,USD,340600.4
+API-00125,2026-02-25,iPhone 16 Pro,1,983.38,online_platform,USD,275346.4
+API-00126,2026-01-05,Samsung Galaxy A36,1,346.95,online_platform,USD,97146.0
+API-00127,2026-03-27,iPhone 16 Pro Max,1,1214.46,online_platform,USD,340048.8
+API-00128,2026-01-12,Google Pixel 9 Pro,1,968.62,online_platform,USD,271213.6
+API-00129,2026-03-27,Samsung Galaxy S25 Ultra,1,1236.91,online_platform,USD,346334.8
+API-00130,2026-03-25,Samsung Galaxy A56,1,463.14,online_platform,USD,129679.2
+API-00131,2026-03-24,iPhone 16,1,825.52,online_platform,USD,231145.6
+API-00132,2026-02-06,OnePlus 13,1,913.41,online_platform,USD,255754.8
+API-00133,2026-01-15,iPhone 16,1,814.71,online_platform,USD,228118.8
+API-00134,2026-01-11,iPhone 16,1,819.87,online_platform,USD,229563.6
+API-00135,2026-02-23,Samsung Galaxy S25,1,874.66,online_platform,USD,244904.8
+API-00136,2026-02-01,Samsung Galaxy A56,1,454.35,online_platform,USD,127218.0
+API-00137,2026-02-06,iPhone 16,1,793.5,online_platform,USD,222180.0
+API-00138,2026-01-25,iPhone 16,1,783.16,online_platform,USD,219284.8
+API-00139,2026-01-08,Samsung Galaxy S25 Ultra,1,1222.92,online_platform,USD,342417.6
+API-00140,2026-03-02,iPhone 16 Pro Max,1,1239.26,online_platform,USD,346992.8
+API-00141,2026-02-01,iPhone 16,1,770.25,online_platform,USD,215670.0
+API-00142,2026-02-17,Samsung Galaxy S25,1,816.26,online_platform,USD,228552.8
+API-00143,2026-02-24,Samsung Galaxy A36,3,1056.2,online_platform,USD,295736.0
+API-00144,2026-03-21,Samsung Galaxy A36,2,693.82,online_platform,USD,194269.6
+API-00145,2026-03-08,iPhone 16,1,794.21,online_platform,USD,222378.8
+API-00146,2026-02-21,OnePlus 13,1,896.52,online_platform,USD,251025.6
+API-00147,2026-02-24,Samsung Galaxy A36,2,695.15,online_platform,USD,194642.0
+API-00148,2026-02-23,Samsung Galaxy A36,1,356.08,online_platform,USD,99702.4
+API-00149,2026-03-04,iPhone 16 Pro,1,1032.59,online_platform,USD,289125.2
+API-00150,2026-01-23,Google Pixel 9,1,728.59,online_platform,USD,204005.2
+POS-00001,2026-01-11,Samsung Galaxy A56,1,124014.8,physical_store,PKR,124014.8
+POS-00002,2026-01-15,Samsung Galaxy S25,1,233884.0,physical_store,PKR,233884.0
+POS-00003,2026-03-25,Samsung Galaxy S25,1,229160.4,physical_store,PKR,229160.4
+POS-00004,2026-01-20,iPhone 16,1,218820.0,physical_store,PKR,218820.0
+POS-00005,2026-01-10,Google Pixel 9,1,211898.4,physical_store,PKR,211898.4
+POS-00006,2026-01-05,Samsung Galaxy S25,1,231758.8,physical_store,PKR,231758.8
+POS-00007,2026-02-10,Samsung Galaxy A56,1,121906.4,physical_store,PKR,121906.4
+POS-00008,2026-02-10,Samsung Galaxy S25,1,243404.0,physical_store,PKR,243404.0
+POS-00009,2026-03-09,iPhone 16 Pro,2,567198.8,physical_store,PKR,567198.8
+POS-00010,2026-03-31,Google Pixel 9 Pro,1,269049.2,physical_store,PKR,269049.2
+POS-00011,2026-02-17,iPhone 16,1,231378.0,physical_store,PKR,231378.0
+POS-00012,2026-01-03,Samsung Galaxy A56,1,123477.2,physical_store,PKR,123477.2
+POS-00013,2026-01-27,iPhone 16 Pro,1,278084.8,physical_store,PKR,278084.8
+POS-00014,2026-02-28,Google Pixel 9,1,210912.8,physical_store,PKR,210912.8
+POS-00015,2026-03-07,iPhone 16,1,226016.0,physical_store,PKR,226016.0
+POS-00016,2026-03-26,Samsung Galaxy S25,2,480961.6,physical_store,PKR,480961.6
+POS-00017,2026-01-22,Google Pixel 9,1,204671.6,physical_store,PKR,204671.6
+POS-00018,2026-01-14,iPhone 16,1,215093.2,physical_store,PKR,215093.2
+POS-00019,2026-03-21,OnePlus 13,1,247531.2,physical_store,PKR,247531.2
+POS-00020,2026-02-01,Samsung Galaxy A36,1,99136.8,physical_store,PKR,99136.8
+POS-00021,2026-03-05,Samsung Galaxy A36,1,94295.6,physical_store,PKR,94295.6
+POS-00022,2026-02-03,OnePlus 13,1,258941.2,physical_store,PKR,258941.2
+POS-00023,2026-01-09,Samsung Galaxy S25,1,245506.8,physical_store,PKR,245506.8
+POS-00024,2026-02-20,Samsung Galaxy S25,1,243614.0,physical_store,PKR,243614.0
+POS-00025,2026-03-26,Samsung Galaxy S25 Ultra,1,342846.0,physical_store,PKR,342846.0
+POS-00026,2026-02-19,Samsung Galaxy A36,2,198346.4,physical_store,PKR,198346.4
+POS-00027,2026-02-18,Samsung Galaxy A56,1,122600.8,physical_store,PKR,122600.8
+POS-00028,2026-02-11,Samsung Galaxy A36,1,98705.6,physical_store,PKR,98705.6
+POS-00029,2026-01-30,Google Pixel 9,1,206998.4,physical_store,PKR,206998.4
+POS-00030,2026-02-20,Samsung Galaxy A36,1,101312.4,physical_store,PKR,101312.4
+POS-00031,2026-02-22,iPhone 16,1,225621.2,physical_store,PKR,225621.2
+POS-00032,2026-03-01,Google Pixel 9 Pro,1,269225.6,physical_store,PKR,269225.6
+POS-00033,2026-03-15,iPhone 16,1,219147.6,physical_store,PKR,219147.6
+POS-00034,2026-03-21,Samsung Galaxy S25 Ultra,1,343719.6,physical_store,PKR,343719.6
+POS-00035,2026-02-10,iPhone 16,1,231915.6,physical_store,PKR,231915.6
+POS-00036,2026-02-18,Google Pixel 9,2,423147.2,physical_store,PKR,423147.2
+POS-00037,2026-03-26,iPhone 16 Pro,1,279168.4,physical_store,PKR,279168.4
+POS-00038,2026-02-19,Google Pixel 9 Pro,1,260596.0,physical_store,PKR,260596.0
+POS-00039,2026-03-31,Samsung Galaxy A56,1,123639.6,physical_store,PKR,123639.6
+POS-00040,2026-02-11,Google Pixel 9,1,205298.8,physical_store,PKR,205298.8
+POS-00041,2026-03-27,Samsung Galaxy A36,1,94603.6,physical_store,PKR,94603.6
+POS-00042,2026-03-19,iPhone 16,1,225442.0,physical_store,PKR,225442.0
+POS-00043,2026-03-27,Samsung Galaxy S25,1,231056.0,physical_store,PKR,231056.0
+POS-00044,2026-01-11,iPhone 16 Pro Max,1,341997.6,physical_store,PKR,341997.6
+POS-00045,2026-02-05,OnePlus 13,1,254889.6,physical_store,PKR,254889.6
+POS-00046,2026-01-19,Google Pixel 9,1,212077.6,physical_store,PKR,212077.6
+POS-00047,2026-02-03,iPhone 16 Pro Max,1,332816.4,physical_store,PKR,332816.4
+POS-00048,2026-03-10,Samsung Galaxy S25,1,229362.0,physical_store,PKR,229362.0
+POS-00049,2026-03-12,Samsung Galaxy A36,1,96737.2,physical_store,PKR,96737.2
+POS-00050,2026-03-06,Samsung Galaxy A36,1,96157.6,physical_store,PKR,96157.6
+POS-00051,2026-02-23,Samsung Galaxy A56,1,130006.8,physical_store,PKR,130006.8
+POS-00052,2026-01-31,Samsung Galaxy S25,1,242491.2,physical_store,PKR,242491.2
+POS-00053,2026-03-19,Google Pixel 9,1,209266.4,physical_store,PKR,209266.4
+POS-00054,2026-03-01,Google Pixel 9,2,435338.4,physical_store,PKR,435338.4
+POS-00055,2026-02-23,Samsung Galaxy S25,1,235102.0,physical_store,PKR,235102.0
+POS-00056,2026-01-19,OnePlus 13,1,250230.4,physical_store,PKR,250230.4
+POS-00057,2026-03-05,iPhone 16 Pro Max,2,679204.4,physical_store,PKR,679204.4
+POS-00058,2026-02-20,iPhone 16 Pro,1,272773.2,physical_store,PKR,272773.2
+POS-00059,2026-02-15,Samsung Galaxy A56,1,121343.6,physical_store,PKR,121343.6
+POS-00060,2026-03-24,Google Pixel 9,1,209994.4,physical_store,PKR,209994.4
+POS-00061,2026-02-16,iPhone 16 Pro,1,269774.4,physical_store,PKR,269774.4
+POS-00062,2026-01-25,iPhone 16 Pro Max,1,346110.8,physical_store,PKR,346110.8
+POS-00063,2026-03-02,iPhone 16,1,229541.2,physical_store,PKR,229541.2
+POS-00064,2026-03-19,iPhone 16,2,436301.6,physical_store,PKR,436301.6
+POS-00065,2026-01-13,iPhone 16,1,218162.0,physical_store,PKR,218162.0
+POS-00066,2026-03-29,Samsung Galaxy S25 Ultra,1,333132.8,physical_store,PKR,333132.8
+POS-00067,2026-02-05,iPhone 16 Pro Max,2,660416.4,physical_store,PKR,660416.4
+POS-00068,2026-02-23,Samsung Galaxy S25,2,471002.0,physical_store,PKR,471002.0
+POS-00069,2026-02-27,iPhone 16 Pro Max,2,682620.4,physical_store,PKR,682620.4
+POS-00070,2026-02-18,Samsung Galaxy A56,1,122407.6,physical_store,PKR,122407.6
+POS-00071,2026-01-12,Samsung Galaxy S25,1,234144.4,physical_store,PKR,234144.4
+POS-00072,2026-01-03,Samsung Galaxy S25,1,245044.8,physical_store,PKR,245044.8
+POS-00073,2026-01-03,Samsung Galaxy S25 Ultra,2,695279.2,physical_store,PKR,695279.2
+POS-00074,2026-02-25,Samsung Galaxy S25,1,233021.6,physical_store,PKR,233021.6
+POS-00075,2026-03-06,Samsung Galaxy A36,1,98022.4,physical_store,PKR,98022.4
+POS-00076,2026-03-28,Samsung Galaxy A56,1,121531.2,physical_store,PKR,121531.2
+POS-00077,2026-02-28,Samsung Galaxy S25 Ultra,2,698213.6,physical_store,PKR,698213.6
+POS-00078,2026-03-18,Samsung Galaxy A36,1,95418.4,physical_store,PKR,95418.4
+POS-00079,2026-02-14,Samsung Galaxy A36,2,199099.6,physical_store,PKR,199099.6
+POS-00080,2026-03-30,Samsung Galaxy A56,1,122878.0,physical_store,PKR,122878.0
+POS-00081,2026-03-25,Samsung Galaxy A56,1,130964.4,physical_store,PKR,130964.4
+POS-00082,2026-02-27,Samsung Galaxy S25,1,247438.8,physical_store,PKR,247438.8
+POS-00083,2026-03-28,iPhone 16 Pro,1,280840.0,physical_store,PKR,280840.0
+POS-00084,2026-01-14,Google Pixel 9,2,406078.4,physical_store,PKR,406078.4
+POS-00085,2026-02-17,Samsung Galaxy S25 Ultra,2,663065.2,physical_store,PKR,663065.2
+POS-00086,2026-01-24,OnePlus 13,1,250611.2,physical_store,PKR,250611.2
+POS-00087,2026-01-25,Samsung Galaxy S25 Ultra,1,347631.2,physical_store,PKR,347631.2
+POS-00088,2026-02-02,iPhone 16 Pro Max,3,1022893.2,physical_store,PKR,1022893.2
+POS-00089,2026-01-01,OnePlus 13,2,503890.8,physical_store,PKR,503890.8
+POS-00090,2026-03-28,Samsung Galaxy A36,1,97736.8,physical_store,PKR,97736.8
+POS-00091,2026-03-26,Samsung Galaxy S25,1,242802.0,physical_store,PKR,242802.0
+POS-00092,2026-03-07,Google Pixel 9,1,205982.0,physical_store,PKR,205982.0
+POS-00093,2026-01-28,Samsung Galaxy S25,1,242124.4,physical_store,PKR,242124.4
+POS-00094,2026-02-08,iPhone 16,1,224714.0,physical_store,PKR,224714.0
+POS-00095,2026-03-25,Samsung Galaxy S25 Ultra,1,326858.0,physical_store,PKR,326858.0
+POS-00096,2026-01-18,Samsung Galaxy S25 Ultra,1,328767.6,physical_store,PKR,328767.6
+POS-00097,2026-03-03,Samsung Galaxy A56,2,251048.0,physical_store,PKR,251048.0
+POS-00098,2026-03-14,OnePlus 13,1,250264.0,physical_store,PKR,250264.0
+POS-00099,2026-02-03,Samsung Galaxy A56,2,242009.6,physical_store,PKR,242009.6
+POS-00100,2026-03-02,Samsung Galaxy A36,1,99069.6,physical_store,PKR,99069.6
+POS-00101,2026-03-23,Google Pixel 9 Pro,1,270729.2,physical_store,PKR,270729.2
+POS-00102,2026-03-09,OnePlus 13,1,255225.6,physical_store,PKR,255225.6
+POS-00103,2026-02-14,Samsung Galaxy A36,2,194924.8,physical_store,PKR,194924.8
+POS-00104,2026-01-04,OnePlus 13,2,500620.4,physical_store,PKR,500620.4
+POS-00105,2026-01-04,Samsung Galaxy A36,3,303060.8,physical_store,PKR,303060.8
+POS-00106,2026-02-02,iPhone 16 Pro,1,282892.4,physical_store,PKR,282892.4
+POS-00107,2026-02-26,Samsung Galaxy A56,1,128545.2,physical_store,PKR,128545.2
+POS-00108,2026-03-06,Google Pixel 9,1,212942.8,physical_store,PKR,212942.8
+POS-00109,2026-01-19,Samsung Galaxy A56,2,256438.0,physical_store,PKR,256438.0
+POS-00110,2026-01-29,iPhone 16 Pro,1,288974.0,physical_store,PKR,288974.0
+POS-00111,2026-03-23,Samsung Galaxy A56,1,126411.6,physical_store,PKR,126411.6
+POS-00112,2026-03-17,Samsung Galaxy A36,1,99629.6,physical_store,PKR,99629.6
+POS-00113,2026-03-11,Samsung Galaxy A36,1,98688.8,physical_store,PKR,98688.8
+POS-00114,2026-02-13,Google Pixel 9,1,213869.6,physical_store,PKR,213869.6
+POS-00115,2026-02-19,Samsung Galaxy A56,1,124462.8,physical_store,PKR,124462.8
+POS-00116,2026-03-12,iPhone 16 Pro,1,270373.6,physical_store,PKR,270373.6
+POS-00117,2026-02-18,iPhone 16,1,216568.8,physical_store,PKR,216568.8
+POS-00118,2026-02-11,Samsung Galaxy S25 Ultra,1,343929.6,physical_store,PKR,343929.6
+POS-00119,2026-02-19,Google Pixel 9,1,211332.8,physical_store,PKR,211332.8
+POS-00120,2026-03-23,Samsung Galaxy A56,1,121088.8,physical_store,PKR,121088.8
+POS-00121,2026-03-06,Samsung Galaxy S25 Ultra,1,322898.8,physical_store,PKR,322898.8
+POS-00122,2026-01-23,iPhone 16,1,224383.6,physical_store,PKR,224383.6
+POS-00123,2026-03-10,Google Pixel 9,1,215020.4,physical_store,PKR,215020.4
+POS-00124,2026-01-02,Samsung Galaxy A56,2,254704.8,physical_store,PKR,254704.8
+POS-00125,2026-02-16,Google Pixel 9 Pro,1,271236.0,physical_store,PKR,271236.0
+POS-00126,2026-02-11,Google Pixel 9,1,207320.4,physical_store,PKR,207320.4
+POS-00127,2026-02-04,Google Pixel 9 Pro,1,273126.0,physical_store,PKR,273126.0
+POS-00128,2026-03-03,Samsung Galaxy A56,3,388724.0,physical_store,PKR,388724.0
+POS-00129,2026-01-28,Samsung Galaxy S25,1,234967.6,physical_store,PKR,234967.6
+POS-00130,2026-01-29,iPhone 16,1,225556.8,physical_store,PKR,225556.8
+POS-00131,2026-01-20,Samsung Galaxy A36,1,98263.2,physical_store,PKR,98263.2
+POS-00132,2026-03-27,Samsung Galaxy S25,1,241939.6,physical_store,PKR,241939.6
+POS-00133,2026-02-01,Google Pixel 9 Pro,1,269707.2,physical_store,PKR,269707.2
+POS-00134,2026-03-10,Samsung Galaxy A56,1,128772.0,physical_store,PKR,128772.0
+POS-00135,2026-01-26,Samsung Galaxy A36,1,99932.0,physical_store,PKR,99932.0
+POS-00136,2026-03-10,Samsung Galaxy A36,1,95197.2,physical_store,PKR,95197.2
+POS-00137,2026-02-12,Samsung Galaxy S25 Ultra,2,679229.6,physical_store,PKR,679229.6
+POS-00138,2026-03-29,Google Pixel 9,1,217702.8,physical_store,PKR,217702.8
+POS-00139,2026-01-18,Samsung Galaxy A56,1,129001.6,physical_store,PKR,129001.6
+POS-00140,2026-02-26,Samsung Galaxy A36,1,99716.4,physical_store,PKR,99716.4
+POS-00141,2026-02-27,Samsung Galaxy S25,1,233130.8,physical_store,PKR,233130.8
+POS-00142,2026-01-18,iPhone 16 Pro Max,1,325320.8,physical_store,PKR,325320.8
+POS-00143,2026-01-05,Samsung Galaxy A36,2,194527.2,physical_store,PKR,194527.2
+POS-00144,2026-01-09,Google Pixel 9,1,202647.2,physical_store,PKR,202647.2
+POS-00145,2026-01-03,Samsung Galaxy A56,2,246629.6,physical_store,PKR,246629.6
+POS-00146,2026-03-17,Google Pixel 9,1,202638.8,physical_store,PKR,202638.8
+POS-00147,2026-01-01,iPhone 16,1,229348.0,physical_store,PKR,229348.0
+POS-00148,2026-02-05,Samsung Galaxy A56,1,125028.4,physical_store,PKR,125028.4
+POS-00149,2026-03-09,Samsung Galaxy S25 Ultra,2,669130.0,physical_store,PKR,669130.0
+POS-00150,2026-01-20,Samsung Galaxy S25,2,465738.0,physical_store,PKR,465738.0
+POS-00151,2026-03-14,Samsung Galaxy A36,2,202675.2,physical_store,PKR,202675.2
+POS-00152,2026-03-03,Google Pixel 9,2,424424.0,physical_store,PKR,424424.0
+POS-00153,2026-01-26,Samsung Galaxy S25,1,229325.6,physical_store,PKR,229325.6
+POS-00154,2026-01-28,Samsung Galaxy A36,1,100497.6,physical_store,PKR,100497.6
+POS-00155,2026-02-27,Google Pixel 9,2,414472.8,physical_store,PKR,414472.8
+POS-00156,2026-02-12,iPhone 16 Pro,1,281870.4,physical_store,PKR,281870.4
+POS-00157,2026-03-22,Samsung Galaxy A36,1,101354.4,physical_store,PKR,101354.4
+POS-00158,2026-03-17,Samsung Galaxy S25,2,488849.2,physical_store,PKR,488849.2
+POS-00159,2026-01-11,Google Pixel 9,2,405403.6,physical_store,PKR,405403.6
+POS-00160,2026-01-02,iPhone 16,2,450528.4,physical_store,PKR,450528.4
+POS-00161,2026-03-21,Samsung Galaxy S25 Ultra,1,327776.4,physical_store,PKR,327776.4
+POS-00162,2026-01-06,Samsung Galaxy S25,1,233301.6,physical_store,PKR,233301.6
+POS-00163,2026-01-28,Samsung Galaxy A56,1,130866.4,physical_store,PKR,130866.4
+POS-00164,2026-02-25,Google Pixel 9 Pro,1,275539.6,physical_store,PKR,275539.6
+POS-00165,2026-01-26,Samsung Galaxy S25 Ultra,1,328907.6,physical_store,PKR,328907.6
+POS-00166,2026-02-19,Samsung Galaxy A56,1,122175.2,physical_store,PKR,122175.2
+POS-00167,2026-03-27,Samsung Galaxy S25,1,243546.8,physical_store,PKR,243546.8
+POS-00168,2026-02-14,Samsung Galaxy A56,1,130849.6,physical_store,PKR,130849.6
+POS-00169,2026-03-08,Samsung Galaxy A36,1,94900.4,physical_store,PKR,94900.4
+POS-00170,2026-01-26,Samsung Galaxy S25,1,241673.6,physical_store,PKR,241673.6
+POS-00171,2026-02-09,Samsung Galaxy A36,1,96283.6,physical_store,PKR,96283.6
+POS-00172,2026-02-17,Google Pixel 9,1,213113.6,physical_store,PKR,213113.6
+POS-00173,2026-01-02,iPhone 16 Pro Max,1,326006.8,physical_store,PKR,326006.8
+POS-00174,2026-03-11,OnePlus 13,1,249051.6,physical_store,PKR,249051.6
+POS-00175,2026-03-14,Samsung Galaxy S25,2,491856.4,physical_store,PKR,491856.4
+POS-00176,2026-03-05,Samsung Galaxy A56,1,122164.0,physical_store,PKR,122164.0
+POS-00177,2026-03-11,Samsung Galaxy S25 Ultra,1,322607.6,physical_store,PKR,322607.6
+POS-00178,2026-01-26,Samsung Galaxy S25,1,230210.4,physical_store,PKR,230210.4
+POS-00179,2026-01-09,Samsung Galaxy A36,2,200466.0,physical_store,PKR,200466.0
+POS-00180,2026-03-06,Samsung Galaxy A36,1,99638.0,physical_store,PKR,99638.0
+POS-00181,2026-01-25,iPhone 16 Pro,1,280758.8,physical_store,PKR,280758.8
+POS-00182,2026-03-04,Google Pixel 9,1,215090.4,physical_store,PKR,215090.4
+POS-00183,2026-03-06,Samsung Galaxy A56,1,121760.8,physical_store,PKR,121760.8
+POS-00184,2026-03-23,Samsung Galaxy S25 Ultra,3,974136.8,physical_store,PKR,974136.8
+POS-00185,2026-03-08,Samsung Galaxy S25,1,234242.4,physical_store,PKR,234242.4
+POS-00186,2026-03-22,OnePlus 13,1,244655.6,physical_store,PKR,244655.6
+POS-00187,2026-01-23,Samsung Galaxy A36,1,100296.0,physical_store,PKR,100296.0
+POS-00188,2026-03-05,Google Pixel 9 Pro,1,262262.0,physical_store,PKR,262262.0
+POS-00189,2026-03-14,Samsung Galaxy A56,1,124000.8,physical_store,PKR,124000.8
+POS-00190,2026-03-20,Google Pixel 9,1,201941.6,physical_store,PKR,201941.6
+POS-00191,2026-02-18,Samsung Galaxy A56,1,130244.8,physical_store,PKR,130244.8
+POS-00192,2026-01-31,iPhone 16,1,218887.2,physical_store,PKR,218887.2
+POS-00193,2026-01-07,Samsung Galaxy S25 Ultra,2,672305.2,physical_store,PKR,672305.2
+POS-00194,2026-01-28,Google Pixel 9,1,214130.0,physical_store,PKR,214130.0
+POS-00195,2026-01-06,Samsung Galaxy S25,2,475700.4,physical_store,PKR,475700.4
+POS-00196,2026-02-27,iPhone 16 Pro,1,272067.6,physical_store,PKR,272067.6
+POS-00197,2026-02-06,OnePlus 13,1,250443.2,physical_store,PKR,250443.2
+POS-00198,2026-01-17,Google Pixel 9 Pro,1,256779.6,physical_store,PKR,256779.6
+POS-00199,2026-02-11,Samsung Galaxy A56,1,125543.6,physical_store,PKR,125543.6
+POS-00200,2026-03-10,Samsung Galaxy A36,1,100735.6,physical_store,PKR,100735.6
+WEB-00001,2026-01-19,Samsung Galaxy S25,1,881.24,website,USD,246747.2
+WEB-00002,2026-01-13,Samsung Galaxy A56,1,448.31,website,USD,125526.8
+WEB-00003,2026-02-25,Samsung Galaxy A36,1,352.15,website,USD,98602.0
+WEB-00004,2026-02-25,iPhone 16,2,1586.42,website,USD,444197.6
+WEB-00005,2026-01-16,Samsung Galaxy S25,1,841.56,website,USD,235636.8
+WEB-00006,2026-03-05,Samsung Galaxy S25,1,824.75,website,USD,230930.0
+WEB-00007,2026-02-04,Samsung Galaxy A56,3,1358.12,website,USD,380273.6
+WEB-00008,2026-01-08,Samsung Galaxy A56,1,438.72,website,USD,122841.6
+WEB-00009,2026-02-05,Samsung Galaxy S25,1,876.44,website,USD,245403.2
+WEB-00010,2026-03-16,Samsung Galaxy A36,1,354.31,website,USD,99206.8
+WEB-00011,2026-03-21,iPhone 16 Pro,1,996.59,website,USD,279045.2
+WEB-00012,2026-02-12,iPhone 16 Pro,1,1002.31,website,USD,280646.8
+WEB-00013,2026-01-11,iPhone 16 Pro,1,1022.47,website,USD,286291.6
+WEB-00014,2026-02-17,Samsung Galaxy S25,1,865.52,website,USD,242345.6
+WEB-00015,2026-03-12,iPhone 16 Pro,1,1013.01,website,USD,283642.8
+WEB-00016,2026-02-16,Samsung Galaxy A56,2,915.49,website,USD,256337.2
+WEB-00017,2026-03-19,Samsung Galaxy S25,2,1737.22,website,USD,486421.6
+WEB-00018,2026-03-27,Samsung Galaxy A56,1,458.32,website,USD,128329.6
+WEB-00019,2026-03-30,iPhone 16,1,802.25,website,USD,224630.0
+WEB-00020,2026-01-01,Samsung Galaxy A36,1,338.96,website,USD,94908.8
+WEB-00021,2026-01-17,Google Pixel 9,2,1528.15,website,USD,427882.0
+WEB-00022,2026-02-13,OnePlus 13,2,1745.07,website,USD,488619.6
+WEB-00023,2026-03-31,Samsung Galaxy A36,1,348.77,website,USD,97655.6
+WEB-00024,2026-01-12,Samsung Galaxy A56,2,915.29,website,USD,256281.2
+WEB-00025,2026-03-28,Samsung Galaxy S25,1,843.52,website,USD,236185.6
+WEB-00026,2026-02-03,iPhone 16 Pro,1,1007.54,website,USD,282111.2
+WEB-00027,2026-02-20,Samsung Galaxy A36,1,345.72,website,USD,96801.6
+WEB-00028,2026-01-25,Samsung Galaxy S25 Ultra,1,1219.8,website,USD,341544.0
+WEB-00029,2026-02-08,OnePlus 13,1,879.98,website,USD,246394.4
+WEB-00030,2026-02-19,Samsung Galaxy S25 Ultra,1,1230.98,website,USD,344674.4
+WEB-00031,2026-03-06,Samsung Galaxy A56,1,434.2,website,USD,121576.0
+WEB-00032,2026-03-20,Samsung Galaxy S25,1,873.59,website,USD,244605.2
+WEB-00033,2026-03-06,Google Pixel 9 Pro,1,984.29,website,USD,275601.2
+WEB-00034,2026-01-17,iPhone 16,1,796.73,website,USD,223084.4
+WEB-00035,2026-01-14,Samsung Galaxy A56,1,457.17,website,USD,128007.6
+WEB-00036,2026-01-26,Samsung Galaxy S25,1,841.62,website,USD,235653.6
+WEB-00037,2026-01-15,Samsung Galaxy S25,1,838.33,website,USD,234732.4
+WEB-00038,2026-03-15,Samsung Galaxy A56,1,437.45,website,USD,122486.0
+WEB-00039,2026-01-12,Samsung Galaxy A56,1,441.66,website,USD,123664.8
+WEB-00040,2026-03-24,iPhone 16 Pro,1,1023.55,website,USD,286594.0
+WEB-00041,2026-02-10,Samsung Galaxy A36,1,342.25,website,USD,95830.0
+WEB-00042,2026-03-23,iPhone 16 Pro Max,1,1166.43,website,USD,326600.4
+WEB-00043,2026-03-03,iPhone 16,1,830.54,website,USD,232551.2
+WEB-00044,2026-03-12,Samsung Galaxy A56,2,899.05,website,USD,251734.0
+WEB-00045,2026-02-25,iPhone 16,1,801.15,website,USD,224322.0
+WEB-00046,2026-03-31,iPhone 16,1,808.91,website,USD,226494.8
+WEB-00047,2026-01-04,Google Pixel 9,1,758.78,website,USD,212458.4
+WEB-00048,2026-01-12,Google Pixel 9,1,774.26,website,USD,216792.8
+WEB-00049,2026-01-26,Google Pixel 9 Pro,1,958.41,website,USD,268354.8
+WEB-00050,2026-02-02,iPhone 16 Pro Max,1,1168.31,website,USD,327126.8
+WEB-00051,2026-01-09,OnePlus 13,1,888.61,website,USD,248810.8
+WEB-00052,2026-01-18,Samsung Galaxy A36,1,339.2,website,USD,94976.0
+WEB-00053,2026-01-13,Samsung Galaxy A56,1,460.2,website,USD,128856.0
+WEB-00054,2026-02-09,iPhone 16 Pro,1,1026.89,website,USD,287529.2
+WEB-00055,2026-01-24,Samsung Galaxy S25 Ultra,1,1187.95,website,USD,332626.0
+WEB-00056,2026-03-17,OnePlus 13,1,885.14,website,USD,247839.2
+WEB-00057,2026-02-08,iPhone 16,2,1649.4,website,USD,461832.0
+WEB-00058,2026-01-23,Google Pixel 9,1,761.26,website,USD,213152.8
+WEB-00059,2026-01-25,iPhone 16,1,784.7,website,USD,219716.0
+WEB-00060,2026-01-24,Samsung Galaxy A36,2,727.6,website,USD,203728.0
+WEB-00061,2026-03-07,Google Pixel 9,1,741.76,website,USD,207692.8
+WEB-00062,2026-03-06,Samsung Galaxy S25,1,867.5,website,USD,242900.0
+WEB-00063,2026-03-30,Samsung Galaxy A56,1,450.65,website,USD,126182.0
+WEB-00064,2026-03-22,Samsung Galaxy S25,1,847.22,website,USD,237221.6
+WEB-00065,2026-01-14,Samsung Galaxy A36,1,336.25,website,USD,94150.0
+WEB-00066,2026-01-10,iPhone 16 Pro,1,982.98,website,USD,275234.4
+WEB-00067,2026-03-31,iPhone 16 Pro,1,967.01,website,USD,270762.8
+WEB-00068,2026-01-19,iPhone 16 Pro,1,1036.04,website,USD,290091.2
+WEB-00069,2026-02-12,Samsung Galaxy A56,1,465.18,website,USD,130250.4
+WEB-00070,2026-02-11,Samsung Galaxy S25,1,828.59,website,USD,232005.2
+WEB-00071,2026-01-16,iPhone 16,1,794.53,website,USD,222468.4
+WEB-00072,2026-01-11,Samsung Galaxy S25,1,830.89,website,USD,232649.2
+WEB-00073,2026-01-28,Samsung Galaxy S25,1,832.63,website,USD,233136.4
+WEB-00074,2026-01-15,Google Pixel 9,1,725.97,website,USD,203271.6
+WEB-00075,2026-03-06,Samsung Galaxy S25,1,861.44,website,USD,241203.2
+WEB-00076,2026-01-29,Google Pixel 9,1,735.55,website,USD,205954.0
+WEB-00077,2026-01-22,Samsung Galaxy A56,1,454.51,website,USD,127262.8
+WEB-00078,2026-02-22,Samsung Galaxy A56,1,466.09,website,USD,130505.2
+WEB-00079,2026-02-12,iPhone 16 Pro,1,996.76,website,USD,279092.8
+WEB-00080,2026-02-25,iPhone 16,1,808.72,website,USD,226441.6
+WEB-00081,2026-03-08,Google Pixel 9 Pro,2,1947.8,website,USD,545384.0
+WEB-00082,2026-03-16,Samsung Galaxy S25 Ultra,1,1169.14,website,USD,327359.2
+WEB-00083,2026-01-10,Google Pixel 9 Pro,1,947.07,website,USD,265179.6
+WEB-00084,2026-02-02,Samsung Galaxy S25,1,881.84,website,USD,246915.2
+WEB-00085,2026-02-20,iPhone 16 Pro,1,978.49,website,USD,273977.2
+WEB-00086,2026-02-10,iPhone 16 Pro Max,1,1187.14,website,USD,332399.2
+WEB-00087,2026-03-08,Samsung Galaxy A56,1,453.57,website,USD,126999.6
+WEB-00088,2026-01-05,iPhone 16 Pro,2,2028.79,website,USD,568061.2
+WEB-00089,2026-03-13,Samsung Galaxy S25 Ultra,1,1205.31,website,USD,337486.8
+WEB-00090,2026-01-03,Samsung Galaxy A36,1,346.0,website,USD,96880.0
+WEB-00091,2026-02-06,Google Pixel 9 Pro,1,962.65,website,USD,269542.0
+WEB-00092,2026-01-12,iPhone 16,1,769.84,website,USD,215555.2
+WEB-00093,2026-02-04,Samsung Galaxy S25,1,833.18,website,USD,233290.4
+WEB-00094,2026-02-15,OnePlus 13,1,896.44,website,USD,251003.2
+WEB-00095,2026-02-20,Samsung Galaxy S25,2,1673.16,website,USD,468484.8
+WEB-00096,2026-02-15,Samsung Galaxy A56,1,433.58,website,USD,121402.4
+WEB-00097,2026-02-23,iPhone 16 Pro Max,1,1183.74,website,USD,331447.2
+WEB-00098,2026-01-15,iPhone 16,1,799.73,website,USD,223924.4
+WEB-00099,2026-01-14,Samsung Galaxy A36,1,348.45,website,USD,97566.0
+WEB-00100,2026-03-27,Samsung Galaxy A36,1,352.78,website,USD,98778.4
+WEB-00101,2026-02-22,Samsung Galaxy A56,1,435.67,website,USD,121987.6
+WEB-00102,2026-03-21,Samsung Galaxy A56,1,450.31,website,USD,126086.8
+WEB-00103,2026-03-03,iPhone 16 Pro,1,1018.59,website,USD,285205.2
+WEB-00104,2026-02-19,Google Pixel 9,1,766.86,website,USD,214720.8
+WEB-00105,2026-03-22,Google Pixel 9,1,765.95,website,USD,214466.0
+WEB-00106,2026-02-14,Samsung Galaxy S25 Ultra,1,1234.43,website,USD,345640.4
+WEB-00107,2026-03-18,iPhone 16 Pro,1,1001.02,website,USD,280285.6
+WEB-00108,2026-02-04,OnePlus 13,1,929.25,website,USD,260190.0
+WEB-00109,2026-03-20,Samsung Galaxy A56,1,458.08,website,USD,128262.4
+WEB-00110,2026-01-23,Samsung Galaxy S25,3,2460.37,website,USD,688903.6
+WEB-00111,2026-01-16,iPhone 16 Pro,1,996.2,website,USD,278936.0
+WEB-00112,2026-03-25,iPhone 16 Pro Max,1,1174.03,website,USD,328728.4
+WEB-00113,2026-02-03,iPhone 16 Pro,1,973.78,website,USD,272658.4
+WEB-00114,2026-01-06,Samsung Galaxy A36,1,362.15,website,USD,101402.0
+WEB-00115,2026-03-31,Samsung Galaxy S25,1,856.61,website,USD,239850.8
+WEB-00116,2026-01-09,Samsung Galaxy A36,1,346.39,website,USD,96989.2
+WEB-00117,2026-01-11,Samsung Galaxy A36,1,354.75,website,USD,99330.0
+WEB-00118,2026-01-15,Samsung Galaxy A36,1,340.31,website,USD,95286.8
+WEB-00119,2026-02-04,Samsung Galaxy A36,1,337.71,website,USD,94558.8
+WEB-00120,2026-03-18,Samsung Galaxy S25,3,2590.46,website,USD,725328.8
+WEB-00121,2026-03-14,OnePlus 13,1,933.92,website,USD,261497.6
+WEB-00122,2026-03-31,Samsung Galaxy A56,2,905.79,website,USD,253621.2
+WEB-00123,2026-01-24,Samsung Galaxy S25,1,876.95,website,USD,245546.0
+WEB-00124,2026-02-26,Samsung Galaxy A56,1,457.37,website,USD,128063.6
+WEB-00125,2026-02-07,Samsung Galaxy S25,1,851.64,website,USD,238459.2
+WEB-00126,2026-03-17,Samsung Galaxy A56,1,450.71,website,USD,126198.8
+WEB-00127,2026-01-31,Google Pixel 9 Pro,1,936.26,website,USD,262152.8
+WEB-00128,2026-02-10,Samsung Galaxy A36,1,362.2,website,USD,101416.0
+WEB-00129,2026-01-16,Google Pixel 9 Pro,1,940.67,website,USD,263387.6
+WEB-00130,2026-01-28,Samsung Galaxy S25,3,2505.72,website,USD,701601.6
+WEB-00131,2026-03-15,Samsung Galaxy A56,2,886.8,website,USD,248304.0
+WEB-00132,2026-02-21,Google Pixel 9,1,770.11,website,USD,215630.8
+WEB-00133,2026-01-08,Samsung Galaxy A56,1,465.38,website,USD,130306.4
+WEB-00134,2026-02-14,iPhone 16 Pro Max,1,1159.87,website,USD,324763.6
+WEB-00135,2026-02-05,Samsung Galaxy A36,1,358.62,website,USD,100413.6
+WEB-00136,2026-02-11,Samsung Galaxy A36,1,356.12,website,USD,99713.6
+WEB-00137,2026-02-23,Google Pixel 9,1,770.38,website,USD,215706.4
+WEB-00138,2026-02-15,iPhone 16 Pro,2,2025.22,website,USD,567061.6
+WEB-00139,2026-02-09,OnePlus 13,1,881.36,website,USD,246780.8
+WEB-00140,2026-03-02,Google Pixel 9 Pro,1,955.2,website,USD,267456.0
+WEB-00141,2026-03-20,Samsung Galaxy S25,2,1753.18,website,USD,490890.4
+WEB-00142,2026-01-26,Samsung Galaxy S25 Ultra,1,1193.26,website,USD,334112.8
+WEB-00143,2026-03-18,Google Pixel 9,1,750.73,website,USD,210204.4
+WEB-00144,2026-01-22,Samsung Galaxy S25,1,817.76,website,USD,228972.8
+WEB-00145,2026-02-11,Samsung Galaxy A56,1,446.56,website,USD,125036.8
+WEB-00146,2026-03-01,Samsung Galaxy S25 Ultra,1,1204.44,website,USD,337243.2
+WEB-00147,2026-01-06,Samsung Galaxy S25,1,844.1,website,USD,236348.0
+WEB-00148,2026-03-13,Google Pixel 9 Pro,1,969.14,website,USD,271359.2
+WEB-00149,2026-02-12,iPhone 16 Pro Max,1,1173.78,website,USD,328658.4
+WEB-00150,2026-03-12,Google Pixel 9 Pro,1,977.96,website,USD,273828.8
+WEB-00151,2026-03-09,iPhone 16,1,822.26,website,USD,230232.8
+WEB-00152,2026-02-06,Samsung Galaxy A56,1,465.84,website,USD,130435.2
+WEB-00153,2026-03-10,Samsung Galaxy A56,1,459.5,website,USD,128660.0
+WEB-00154,2026-01-02,OnePlus 13,1,935.51,website,USD,261942.8
+WEB-00155,2026-02-25,Samsung Galaxy S25 Ultra,1,1152.17,website,USD,322607.6
+WEB-00156,2026-03-29,iPhone 16,2,1556.87,website,USD,435923.6
+WEB-00157,2026-02-20,Samsung Galaxy S25,2,1693.99,website,USD,474317.2
+WEB-00158,2026-03-21,OnePlus 13,1,895.65,website,USD,250782.0
+WEB-00159,2026-03-13,Samsung Galaxy S25 Ultra,1,1176.85,website,USD,329518.0
+WEB-00160,2026-02-09,Samsung Galaxy S25,1,833.98,website,USD,233514.4
+WEB-00161,2026-01-02,OnePlus 13,1,896.69,website,USD,251073.2
+WEB-00162,2026-01-16,Samsung Galaxy S25,1,816.08,website,USD,228502.4
+WEB-00163,2026-03-30,Samsung Galaxy A56,1,453.07,website,USD,126859.6
+WEB-00164,2026-02-05,Samsung Galaxy A56,1,458.6,website,USD,128408.0
+WEB-00165,2026-01-04,OnePlus 13,3,2618.41,website,USD,733154.8
+WEB-00166,2026-03-20,Samsung Galaxy S25 Ultra,1,1245.35,website,USD,348698.0
+WEB-00167,2026-02-12,Samsung Galaxy S25 Ultra,1,1156.09,website,USD,323705.2
+WEB-00168,2026-02-01,Samsung Galaxy S25,1,870.86,website,USD,243840.8
+WEB-00169,2026-02-20,OnePlus 13,1,922.85,website,USD,258398.0
+WEB-00170,2026-01-05,iPhone 16 Pro Max,1,1234.78,website,USD,345738.4
+WEB-00171,2026-01-16,OnePlus 13,1,910.53,website,USD,254948.4
+WEB-00172,2026-02-10,Samsung Galaxy S25,1,829.3,website,USD,232204.0
+WEB-00173,2026-01-16,Google Pixel 9,1,755.54,website,USD,211551.2
+WEB-00174,2026-03-14,iPhone 16 Pro Max,1,1222.56,website,USD,342316.8
+WEB-00175,2026-01-23,Google Pixel 9,1,721.47,website,USD,202011.6
+WEB-00176,2026-02-18,Samsung Galaxy S25,2,1735.73,website,USD,486004.4
+WEB-00177,2026-02-17,Samsung Galaxy S25,1,876.71,website,USD,245478.8
+WEB-00178,2026-02-09,Samsung Galaxy S25,1,824.32,website,USD,230809.6
+WEB-00179,2026-02-16,Samsung Galaxy S25,1,831.43,website,USD,232800.4
+WEB-00180,2026-03-22,Google Pixel 9,1,736.46,website,USD,206208.8
+WEB-00181,2026-01-06,OnePlus 13,1,864.8,website,USD,242144.0
+WEB-00182,2026-01-25,Samsung Galaxy A36,1,352.35,website,USD,98658.0
+WEB-00183,2026-02-10,OnePlus 13,2,1807.07,website,USD,505979.6
+WEB-00184,2026-03-06,Samsung Galaxy S25 Ultra,2,2358.12,website,USD,660273.6
+WEB-00185,2026-03-03,Samsung Galaxy A36,1,344.47,website,USD,96451.6
+WEB-00186,2026-02-08,OnePlus 13,2,1845.31,website,USD,516686.8
+WEB-00187,2026-02-16,OnePlus 13,2,1797.17,website,USD,503207.6
+WEB-00188,2026-02-27,Samsung Galaxy A36,1,336.29,website,USD,94161.2
+WEB-00189,2026-03-06,Samsung Galaxy S25,1,878.15,website,USD,245882.0
+WEB-00190,2026-02-25,Samsung Galaxy A56,2,910.12,website,USD,254833.6
+WEB-00191,2026-03-25,Samsung Galaxy A56,1,458.36,website,USD,128340.8
+WEB-00192,2026-03-15,Samsung Galaxy S25,1,871.39,website,USD,243989.2
+WEB-00193,2026-01-23,iPhone 16,1,787.29,website,USD,220441.2
+WEB-00194,2026-03-12,OnePlus 13,1,879.85,website,USD,246358.0
+WEB-00195,2026-02-14,Samsung Galaxy S25,2,1675.13,website,USD,469036.4
+WEB-00196,2026-01-10,Samsung Galaxy S25,1,864.32,website,USD,242009.6
+WEB-00197,2026-02-20,Google Pixel 9 Pro,1,924.47,website,USD,258851.6
+WEB-00198,2026-03-29,OnePlus 13,1,923.6,website,USD,258608.0
+WEB-00199,2026-01-13,Google Pixel 9,1,728.55,website,USD,203994.0
+WEB-00200,2026-01-12,Samsung Galaxy A56,1,465.48,website,USD,130334.4
+WEB-00201,2026-03-08,Google Pixel 9,1,777.47,website,USD,217691.6
+WEB-00202,2026-03-31,OnePlus 13,1,871.33,website,USD,243972.4
+WEB-00203,2026-02-24,Samsung Galaxy S25,1,854.72,website,USD,239321.6
+WEB-00204,2026-02-13,OnePlus 13,1,913.44,website,USD,255763.2
+WEB-00205,2026-02-24,Samsung Galaxy A56,1,445.66,website,USD,124784.8
+WEB-00206,2026-01-16,Samsung Galaxy S25,1,845.86,website,USD,236840.8
+WEB-00207,2026-01-07,Samsung Galaxy S25,1,847.18,website,USD,237210.4
+WEB-00208,2026-01-15,Samsung Galaxy S25,1,817.84,website,USD,228995.2
+WEB-00209,2026-02-06,iPhone 16,1,809.35,website,USD,226618.0
+WEB-00210,2026-01-28,Samsung Galaxy A56,1,435.09,website,USD,121825.2
+WEB-00211,2026-03-12,Google Pixel 9,2,1472.09,website,USD,412185.2
+WEB-00212,2026-03-22,Google Pixel 9,1,768.46,website,USD,215168.8
+WEB-00213,2026-01-13,iPhone 16,1,831.77,website,USD,232895.6
+WEB-00214,2026-03-17,Samsung Galaxy A56,1,440.2,website,USD,123256.0
+WEB-00215,2026-03-31,Samsung Galaxy A56,1,446.37,website,USD,124983.6
+WEB-00216,2026-01-17,Samsung Galaxy A56,1,461.53,website,USD,129228.4
+WEB-00217,2026-02-08,Samsung Galaxy A56,1,467.14,website,USD,130799.2
+WEB-00218,2026-03-17,Google Pixel 9 Pro,1,976.0,website,USD,273280.0
+WEB-00219,2026-01-05,iPhone 16,1,789.18,website,USD,220970.4
+WEB-00220,2026-02-24,Google Pixel 9,1,729.41,website,USD,204234.8
+WEB-00221,2026-03-10,Samsung Galaxy A56,1,433.41,website,USD,121354.8
+WEB-00222,2026-03-16,Samsung Galaxy A56,1,433.06,website,USD,121256.8
+WEB-00223,2026-03-15,Samsung Galaxy S25 Ultra,1,1239.7,website,USD,347116.0
+WEB-00224,2026-03-26,Samsung Galaxy A36,1,336.43,website,USD,94200.4
+WEB-00225,2026-01-15,Samsung Galaxy S25,1,857.29,website,USD,240041.2
+WEB-00226,2026-01-21,Samsung Galaxy S25,1,846.21,website,USD,236938.8
+WEB-00227,2026-01-25,Samsung Galaxy A36,2,673.28,website,USD,188518.4
+WEB-00228,2026-02-10,iPhone 16,1,816.73,website,USD,228684.4
+WEB-00229,2026-02-26,Samsung Galaxy S25,1,834.77,website,USD,233735.6
+WEB-00230,2026-02-07,Samsung Galaxy S25,1,821.77,website,USD,230095.6
+WEB-00231,2026-02-14,Google Pixel 9,1,745.38,website,USD,208706.4
+WEB-00232,2026-03-16,Samsung Galaxy S25,1,833.04,website,USD,233251.2
+WEB-00233,2026-03-19,Samsung Galaxy A36,2,703.9,website,USD,197092.0
+WEB-00234,2026-02-04,Samsung Galaxy S25,1,877.35,website,USD,245658.0
+WEB-00235,2026-01-31,Samsung Galaxy A56,1,463.35,website,USD,129738.0
+WEB-00236,2026-01-21,iPhone 16 Pro,1,1030.76,website,USD,288612.8
+WEB-00237,2026-03-07,Google Pixel 9,2,1478.34,website,USD,413935.2
+WEB-00238,2026-01-15,OnePlus 13,1,871.58,website,USD,244042.4
+WEB-00239,2026-01-24,iPhone 16 Pro,1,980.95,website,USD,274666.0
+WEB-00240,2026-01-03,iPhone 16 Pro Max,1,1176.35,website,USD,329378.0
+WEB-00241,2026-02-26,Samsung Galaxy A56,1,447.04,website,USD,125171.2
+WEB-00242,2026-02-01,Samsung Galaxy S25,1,861.12,website,USD,241113.6
+WEB-00243,2026-03-13,Samsung Galaxy A36,1,353.39,website,USD,98949.2
+WEB-00244,2026-03-20,Samsung Galaxy A36,1,343.27,website,USD,96115.6
+WEB-00245,2026-03-29,Samsung Galaxy A56,1,451.28,website,USD,126358.4
+WEB-00246,2026-02-09,Samsung Galaxy S25,1,838.44,website,USD,234763.2
+WEB-00247,2026-02-26,Samsung Galaxy S25,1,822.66,website,USD,230344.8
+WEB-00248,2026-02-02,Samsung Galaxy A56,1,458.83,website,USD,128472.4
+WEB-00249,2026-02-28,iPhone 16 Pro,1,989.11,website,USD,276950.8
+WEB-00250,2026-03-03,Samsung Galaxy A36,1,359.16,website,USD,100564.8
+WEB-00251,2026-03-22,Samsung Galaxy S25,1,863.65,website,USD,241822.0
+WEB-00252,2026-01-30,Samsung Galaxy A36,2,688.06,website,USD,192656.8
+WEB-00253,2026-01-12,Google Pixel 9,2,1559.68,website,USD,436710.4
+WEB-00254,2026-03-01,Samsung Galaxy A36,2,722.08,website,USD,202182.4
+WEB-00255,2026-03-19,Google Pixel 9 Pro,1,962.01,website,USD,269362.8
+WEB-00256,2026-01-19,Samsung Galaxy A36,1,357.39,website,USD,100069.2
+WEB-00257,2026-02-16,Samsung Galaxy S25,1,867.6,website,USD,242928.0
+WEB-00258,2026-03-23,Samsung Galaxy A56,1,460.08,website,USD,128822.4
+WEB-00259,2026-03-29,OnePlus 13,1,904.45,website,USD,253246.0
+WEB-00260,2026-01-23,OnePlus 13,1,911.97,website,USD,255351.6
+WEB-00261,2026-01-07,iPhone 16 Pro Max,1,1155.07,website,USD,323419.6
+WEB-00262,2026-02-28,Google Pixel 9 Pro,1,986.49,website,USD,276217.2
+WEB-00263,2026-01-12,Google Pixel 9,1,724.73,website,USD,202924.4
+WEB-00264,2026-01-26,Samsung Galaxy A56,1,449.38,website,USD,125826.4
+WEB-00265,2026-02-14,Samsung Galaxy A56,1,463.64,website,USD,129819.2
+WEB-00266,2026-03-01,Google Pixel 9,2,1521.66,website,USD,426064.8
+WEB-00267,2026-03-02,iPhone 16 Pro,1,1006.85,website,USD,281918.0
+WEB-00268,2026-03-06,Google Pixel 9 Pro,3,2744.98,website,USD,768594.4
+WEB-00269,2026-03-12,Google Pixel 9,2,1524.03,website,USD,426728.4
+WEB-00270,2026-02-23,Samsung Galaxy A36,3,1052.67,website,USD,294747.6
+WEB-00271,2026-02-14,Samsung Galaxy A56,1,447.51,website,USD,125302.8
+WEB-00272,2026-03-24,OnePlus 13,1,871.45,website,USD,244006.0
+WEB-00273,2026-01-06,Google Pixel 9,2,1524.1,website,USD,426748.0
+WEB-00274,2026-02-02,Samsung Galaxy A56,1,441.95,website,USD,123746.0
+WEB-00275,2026-02-16,Samsung Galaxy S25,2,1730.79,website,USD,484621.2
+WEB-00276,2026-02-01,iPhone 16 Pro,1,982.65,website,USD,275142.0
+WEB-00277,2026-02-19,iPhone 16,1,815.96,website,USD,228468.8
+WEB-00278,2026-02-19,iPhone 16 Pro Max,1,1208.86,website,USD,338480.8
+WEB-00279,2026-01-16,Google Pixel 9,1,730.46,website,USD,204528.8
+WEB-00280,2026-01-08,Samsung Galaxy A36,1,341.8,website,USD,95704.0
+WEB-00281,2026-01-04,OnePlus 13,1,923.85,website,USD,258678.0
+WEB-00282,2026-02-04,Google Pixel 9,1,743.88,website,USD,208286.4
+WEB-00283,2026-01-18,Samsung Galaxy S25 Ultra,2,2399.02,website,USD,671725.6
+WEB-00284,2026-03-11,iPhone 16,1,806.8,website,USD,225904.0
+WEB-00285,2026-03-08,Samsung Galaxy A36,1,354.52,website,USD,99265.6
+WEB-00286,2026-03-15,Samsung Galaxy A56,1,444.98,website,USD,124594.4
+WEB-00287,2026-01-11,Google Pixel 9,1,760.27,website,USD,212875.6
+WEB-00288,2026-03-09,Samsung Galaxy A56,1,465.21,website,USD,130258.8
+WEB-00289,2026-03-17,Samsung Galaxy A36,1,354.86,website,USD,99360.8
+WEB-00290,2026-01-06,iPhone 16,1,780.43,website,USD,218520.4
+WEB-00291,2026-01-10,iPhone 16,1,830.36,website,USD,232500.8
+WEB-00292,2026-02-08,Samsung Galaxy A56,2,908.93,website,USD,254500.4
+WEB-00293,2026-01-07,iPhone 16 Pro,1,1030.53,website,USD,288548.4
+WEB-00294,2026-01-05,Samsung Galaxy A56,2,925.86,website,USD,259240.8
+WEB-00295,2026-01-25,Samsung Galaxy A56,1,458.76,website,USD,128452.8
+WEB-00296,2026-03-15,iPhone 16,1,816.24,website,USD,228547.2
+WEB-00297,2026-03-30,Samsung Galaxy S25 Ultra,1,1215.28,website,USD,340278.4
+WEB-00298,2026-02-26,Google Pixel 9,1,725.72,website,USD,203201.6
+WEB-00299,2026-03-30,Samsung Galaxy A56,1,432.7,website,USD,121156.0
+WEB-00300,2026-03-25,Google Pixel 9,1,765.04,website,USD,214211.2
+WEB-00301,2026-01-19,Samsung Galaxy A36,1,360.94,website,USD,101063.2
+WEB-00302,2026-03-05,Samsung Galaxy S25 Ultra,1,1171.26,website,USD,327952.8
+WEB-00303,2026-02-13,Samsung Galaxy S25,1,851.69,website,USD,238473.2
+WEB-00304,2026-03-27,iPhone 16 Pro,1,969.48,website,USD,271454.4
+WEB-00305,2026-01-17,iPhone 16,1,775.34,website,USD,217095.2
+WEB-00306,2026-02-18,iPhone 16,1,825.52,website,USD,231145.6
+WEB-00307,2026-01-30,Samsung Galaxy S25 Ultra,1,1213.88,website,USD,339886.4
+WEB-00308,2026-01-13,Samsung Galaxy S25 Ultra,1,1174.03,website,USD,328728.4
+WEB-00309,2026-03-03,Samsung Galaxy S25 Ultra,1,1222.6,website,USD,342328.0
+WEB-00310,2026-03-22,Samsung Galaxy A36,1,346.33,website,USD,96972.4
+WEB-00311,2026-03-18,OnePlus 13,1,877.99,website,USD,245837.2
+WEB-00312,2026-03-09,Google Pixel 9,1,732.95,website,USD,205226.0
+WEB-00313,2026-02-01,Samsung Galaxy A36,1,353.9,website,USD,99092.0
+WEB-00314,2026-02-12,iPhone 16,1,794.74,website,USD,222527.2
+WEB-00315,2026-01-02,Samsung Galaxy A56,1,467.91,website,USD,131014.8
+WEB-00316,2026-03-06,OnePlus 13,1,907.28,website,USD,254038.4
+WEB-00317,2026-03-22,iPhone 16 Pro,2,2039.86,website,USD,571160.8
+WEB-00318,2026-02-19,OnePlus 13,1,913.0,website,USD,255640.0
+WEB-00319,2026-01-31,iPhone 16 Pro Max,1,1219.91,website,USD,341574.8
+WEB-00320,2026-03-02,Google Pixel 9,2,1477.75,website,USD,413770.0
+WEB-00321,2026-03-12,OnePlus 13,3,2769.19,website,USD,775373.2
+WEB-00322,2026-03-16,Samsung Galaxy S25,1,857.62,website,USD,240133.6
+WEB-00323,2026-03-12,OnePlus 13,3,2799.9,website,USD,783972.0
+WEB-00324,2026-02-04,Samsung Galaxy A56,1,448.84,website,USD,125675.2
+WEB-00325,2026-02-20,Samsung Galaxy A56,2,898.62,website,USD,251613.6
+WEB-00326,2026-02-09,OnePlus 13,1,885.66,website,USD,247984.8
+WEB-00327,2026-01-21,iPhone 16,2,1618.8,website,USD,453264.0
+WEB-00328,2026-02-19,Samsung Galaxy S25 Ultra,1,1208.02,website,USD,338245.6
+WEB-00329,2026-02-12,Samsung Galaxy A56,2,922.75,website,USD,258370.0
+WEB-00330,2026-02-17,Google Pixel 9,2,1533.88,website,USD,429486.4
+WEB-00331,2026-03-31,Google Pixel 9 Pro,1,932.08,website,USD,260982.4
+WEB-00332,2026-02-18,OnePlus 13,1,920.05,website,USD,257614.0
+WEB-00333,2026-02-27,Samsung Galaxy S25,1,822.2,website,USD,230216.0
+WEB-00334,2026-03-01,OnePlus 13,1,921.24,website,USD,257947.2
+WEB-00335,2026-03-12,Samsung Galaxy S25 Ultra,1,1217.66,website,USD,340944.8
+WEB-00336,2026-03-18,Samsung Galaxy S25 Ultra,1,1242.13,website,USD,347796.4
+WEB-00337,2026-03-16,Google Pixel 9,1,743.68,website,USD,208230.4
+WEB-00338,2026-01-29,Samsung Galaxy A36,1,347.12,website,USD,97193.6
+WEB-00339,2026-03-08,Samsung Galaxy A36,1,348.83,website,USD,97672.4
+WEB-00340,2026-02-25,Samsung Galaxy S25 Ultra,1,1229.51,website,USD,344262.8
+WEB-00341,2026-02-19,Google Pixel 9 Pro,1,924.18,website,USD,258770.4
+WEB-00342,2026-03-02,Samsung Galaxy S25,1,883.46,website,USD,247368.8
+WEB-00343,2026-03-31,Google Pixel 9,2,1536.87,website,USD,430323.6
+WEB-00344,2026-02-06,Samsung Galaxy A56,1,444.72,website,USD,124521.6
+WEB-00345,2026-01-11,OnePlus 13,1,903.78,website,USD,253058.4
+WEB-00346,2026-01-16,Samsung Galaxy S25 Ultra,2,2371.27,website,USD,663955.6
+WEB-00347,2026-02-24,iPhone 16,1,798.14,website,USD,223479.2
+WEB-00348,2026-03-23,Samsung Galaxy A36,1,349.41,website,USD,97834.8
+WEB-00349,2026-01-15,Samsung Galaxy A36,1,357.67,website,USD,100147.6
+WEB-00350,2026-02-20,Samsung Galaxy S25,1,829.07,website,USD,232139.6
+WEB-00351,2026-01-24,Samsung Galaxy A56,1,467.2,website,USD,130816.0
+WEB-00352,2026-02-13,iPhone 16 Pro Max,2,2386.7,website,USD,668276.0
+WEB-00353,2026-02-10,Google Pixel 9,1,775.42,website,USD,217117.6
+WEB-00354,2026-03-08,Samsung Galaxy A36,1,353.69,website,USD,99033.2
+WEB-00355,2026-02-15,Samsung Galaxy S25,3,2634.63,website,USD,737696.4
+WEB-00356,2026-02-05,OnePlus 13,1,899.46,website,USD,251848.8
+WEB-00357,2026-03-11,Samsung Galaxy A56,2,875.85,website,USD,245238.0
+WEB-00358,2026-01-22,Samsung Galaxy A56,2,879.36,website,USD,246220.8
+WEB-00359,2026-03-10,OnePlus 13,2,1810.32,website,USD,506889.6
+WEB-00360,2026-02-26,Samsung Galaxy A56,1,432.08,website,USD,120982.4
+WEB-00361,2026-02-27,Google Pixel 9 Pro,1,952.63,website,USD,266736.4
+WEB-00362,2026-03-09,Samsung Galaxy S25,1,880.68,website,USD,246590.4
+WEB-00363,2026-03-27,Samsung Galaxy A36,2,672.8,website,USD,188384.0
+WEB-00364,2026-03-17,Samsung Galaxy A36,2,712.24,website,USD,199427.2
+WEB-00365,2026-01-10,OnePlus 13,1,932.54,website,USD,261111.2
+WEB-00366,2026-01-17,Samsung Galaxy A56,1,461.96,website,USD,129348.8
+WEB-00367,2026-02-27,iPhone 16 Pro,2,1989.43,website,USD,557040.4
+WEB-00368,2026-01-05,iPhone 16 Pro,1,1027.4,website,USD,287672.0
+WEB-00369,2026-01-24,OnePlus 13,1,920.72,website,USD,257801.6
+WEB-00370,2026-02-16,Google Pixel 9,1,756.22,website,USD,211741.6
+WEB-00371,2026-03-14,OnePlus 13,1,933.69,website,USD,261433.2
+WEB-00372,2026-01-11,Samsung Galaxy A56,1,452.77,website,USD,126775.6
+WEB-00373,2026-03-11,Google Pixel 9 Pro,1,962.66,website,USD,269544.8
+WEB-00374,2026-02-13,iPhone 16,1,825.82,website,USD,231229.6
+WEB-00375,2026-02-04,Google Pixel 9,1,741.16,website,USD,207524.8
+WEB-00376,2026-01-24,iPhone 16,1,789.19,website,USD,220973.2
+WEB-00377,2026-02-22,Samsung Galaxy A56,1,439.22,website,USD,122981.6
+WEB-00378,2026-01-01,Samsung Galaxy A56,1,460.64,website,USD,128979.2
+WEB-00379,2026-01-04,Samsung Galaxy S25,1,824.83,website,USD,230952.4
+WEB-00380,2026-02-01,iPhone 16 Pro Max,2,2446.49,website,USD,685017.2
+WEB-00381,2026-03-27,Samsung Galaxy A56,1,467.79,website,USD,130981.2
+WEB-00382,2026-01-20,Samsung Galaxy A56,1,463.15,website,USD,129682.0
+WEB-00383,2026-01-25,OnePlus 13,1,894.76,website,USD,250532.8
+WEB-00384,2026-01-13,Samsung Galaxy A36,1,340.59,website,USD,95365.2
+WEB-00385,2026-01-29,iPhone 16,1,826.95,website,USD,231546.0
+WEB-00386,2026-03-17,iPhone 16,1,803.13,website,USD,224876.4
+WEB-00387,2026-03-01,Samsung Galaxy A56,1,467.1,website,USD,130788.0
+WEB-00388,2026-03-13,Samsung Galaxy A36,1,360.51,website,USD,100942.8
+WEB-00389,2026-03-14,Samsung Galaxy A36,1,341.12,website,USD,95513.6
+WEB-00390,2026-01-04,Google Pixel 9 Pro,1,967.25,website,USD,270830.0
+WEB-00391,2026-02-01,Samsung Galaxy S25 Ultra,1,1165.05,website,USD,326214.0
+WEB-00392,2026-01-03,Samsung Galaxy A56,1,440.93,website,USD,123460.4
+WEB-00393,2026-02-28,Samsung Galaxy A56,1,457.22,website,USD,128021.6
+WEB-00394,2026-01-15,Samsung Galaxy S25 Ultra,1,1226.41,website,USD,343394.8
+WEB-00395,2026-03-15,Samsung Galaxy A36,1,349.46,website,USD,97848.8
+WEB-00396,2026-01-21,iPhone 16,1,785.35,website,USD,219898.0
+WEB-00397,2026-02-12,Samsung Galaxy S25 Ultra,1,1168.41,website,USD,327154.8
+WEB-00398,2026-02-14,iPhone 16 Pro,1,993.2,website,USD,278096.0
+WEB-00399,2026-03-25,Samsung Galaxy S25 Ultra,1,1172.3,website,USD,328244.0
+WEB-00400,2026-01-02,Samsung Galaxy A36,1,359.61,website,USD,100690.8
+WEB-00401,2026-03-21,Google Pixel 9 Pro,1,956.39,website,USD,267789.2
+WEB-00402,2026-01-30,Samsung Galaxy S25,1,872.23,website,USD,244224.4
+WEB-00403,2026-02-23,iPhone 16 Pro Max,1,1223.51,website,USD,342582.8
+WEB-00404,2026-02-19,OnePlus 13,1,908.89,website,USD,254489.2
+WEB-00405,2026-02-16,Samsung Galaxy A56,1,437.87,website,USD,122603.6
+WEB-00406,2026-02-12,iPhone 16,1,791.08,website,USD,221502.4
+WEB-00407,2026-03-13,Samsung Galaxy S25 Ultra,2,2395.83,website,USD,670832.4
+WEB-00408,2026-03-15,Samsung Galaxy A56,3,1376.74,website,USD,385487.2
+WEB-00409,2026-03-15,Samsung Galaxy S25,1,868.83,website,USD,243272.4
+WEB-00410,2026-03-09,Google Pixel 9 Pro,1,980.83,website,USD,274632.4
+WEB-00411,2026-03-24,Samsung Galaxy S25 Ultra,1,1164.11,website,USD,325950.8
+WEB-00412,2026-03-21,Samsung Galaxy A56,1,434.73,website,USD,121724.4
+WEB-00413,2026-03-22,Samsung Galaxy A56,2,866.66,website,USD,242664.8
+WEB-00414,2026-02-04,Samsung Galaxy A56,1,434.94,website,USD,121783.2
+WEB-00415,2026-02-21,iPhone 16,1,825.63,website,USD,231176.4
+WEB-00416,2026-02-03,Samsung Galaxy S25 Ultra,1,1204.01,website,USD,337122.8
+WEB-00417,2026-02-04,Samsung Galaxy S25,1,822.84,website,USD,230395.2
+WEB-00418,2026-03-17,iPhone 16 Pro Max,1,1222.73,website,USD,342364.4
+WEB-00419,2026-01-12,Google Pixel 9 Pro,1,981.59,website,USD,274845.2
+WEB-00420,2026-03-26,OnePlus 13,1,900.42,website,USD,252117.6
+WEB-00421,2026-03-22,Samsung Galaxy S25,3,2642.52,website,USD,739905.6
+WEB-00422,2026-03-20,Samsung Galaxy S25,1,830.33,website,USD,232492.4
+WEB-00423,2026-03-19,iPhone 16 Pro,2,1956.97,website,USD,547951.6
+WEB-00424,2026-03-25,Samsung Galaxy S25 Ultra,1,1185.68,website,USD,331990.4
+WEB-00425,2026-03-16,Google Pixel 9 Pro,3,2826.69,website,USD,791473.2
+WEB-00426,2026-03-23,Google Pixel 9 Pro,1,974.01,website,USD,272722.8
+WEB-00427,2026-03-10,Google Pixel 9,1,764.48,website,USD,214054.4
+WEB-00428,2026-01-21,Google Pixel 9,1,746.56,website,USD,209036.8
+WEB-00429,2026-02-26,Samsung Galaxy A56,3,1321.55,website,USD,370034.0
+WEB-00430,2026-01-20,iPhone 16 Pro Max,1,1184.66,website,USD,331704.8
+WEB-00431,2026-02-06,OnePlus 13,1,884.89,website,USD,247769.2
+WEB-00432,2026-01-24,iPhone 16,1,796.54,website,USD,223031.2
+WEB-00433,2026-03-05,iPhone 16,1,806.75,website,USD,225890.0
+WEB-00434,2026-03-02,Samsung Galaxy A36,1,355.41,website,USD,99514.8
+WEB-00435,2026-01-09,Samsung Galaxy A36,1,345.0,website,USD,96600.0
+WEB-00436,2026-01-22,OnePlus 13,1,898.72,website,USD,251641.6
+WEB-00437,2026-03-15,Samsung Galaxy A56,1,447.47,website,USD,125291.6
+WEB-00438,2026-03-16,Samsung Galaxy A56,1,456.08,website,USD,127702.4
+WEB-00439,2026-03-06,Samsung Galaxy S25,2,1677.69,website,USD,469753.2
+WEB-00440,2026-02-04,iPhone 16 Pro,1,983.89,website,USD,275489.2
+WEB-00441,2026-02-08,OnePlus 13,2,1739.06,website,USD,486936.8
+WEB-00442,2026-02-18,Samsung Galaxy A56,1,435.0,website,USD,121800.0
+WEB-00443,2026-01-14,Samsung Galaxy S25,1,829.14,website,USD,232159.2
+WEB-00444,2026-03-24,Google Pixel 9,1,754.99,website,USD,211397.2
+WEB-00445,2026-01-20,iPhone 16,2,1633.05,website,USD,457254.0
+WEB-00446,2026-02-13,Google Pixel 9,1,722.16,website,USD,202204.8
+WEB-00447,2026-02-05,Samsung Galaxy S25,1,848.34,website,USD,237535.2
+WEB-00448,2026-02-02,Samsung Galaxy S25,1,879.51,website,USD,246262.8
+WEB-00449,2026-01-05,iPhone 16,1,788.57,website,USD,220799.6
+WEB-00450,2026-02-13,iPhone 16,1,813.13,website,USD,227676.4
+WEB-00451,2026-01-23,Google Pixel 9,3,2226.27,website,USD,623355.6
+WEB-00452,2026-01-28,Samsung Galaxy S25,1,848.54,website,USD,237591.2
+WEB-00453,2026-03-31,iPhone 16,1,780.13,website,USD,218436.4
+WEB-00454,2026-02-04,Samsung Galaxy S25,2,1700.36,website,USD,476100.8
+WEB-00455,2026-01-31,iPhone 16,2,1616.52,website,USD,452625.6
+WEB-00456,2026-02-21,Samsung Galaxy A36,1,347.97,website,USD,97431.6
+WEB-00457,2026-02-16,Samsung Galaxy A56,1,451.47,website,USD,126411.6
+WEB-00458,2026-02-25,iPhone 16,1,805.47,website,USD,225531.6
+WEB-00459,2026-03-02,iPhone 16 Pro,1,1010.26,website,USD,282872.8
+WEB-00460,2026-03-10,Samsung Galaxy A56,1,451.15,website,USD,126322.0
+WEB-00461,2026-02-23,iPhone 16,1,788.97,website,USD,220911.6
+WEB-00462,2026-01-16,iPhone 16,1,831.38,website,USD,232786.4
+WEB-00463,2026-02-24,OnePlus 13,1,919.67,website,USD,257507.6
+WEB-00464,2026-02-16,Samsung Galaxy S25,1,864.31,website,USD,242006.8
+WEB-00465,2026-02-27,Samsung Galaxy A56,1,466.23,website,USD,130544.4
+WEB-00466,2026-03-04,Google Pixel 9,1,750.9,website,USD,210252.0
+WEB-00467,2026-02-21,Samsung Galaxy A56,1,462.36,website,USD,129460.8
+WEB-00468,2026-01-07,Samsung Galaxy S25,1,872.75,website,USD,244370.0
+WEB-00469,2026-02-12,OnePlus 13,1,931.04,website,USD,260691.2
+WEB-00470,2026-02-07,Samsung Galaxy A36,1,339.33,website,USD,95012.4
+WEB-00471,2026-03-23,Samsung Galaxy S25 Ultra,1,1202.23,website,USD,336624.4
+WEB-00472,2026-01-14,iPhone 16 Pro,1,1001.57,website,USD,280439.6
+WEB-00473,2026-02-17,Google Pixel 9 Pro,1,922.04,website,USD,258171.2
+WEB-00474,2026-03-17,iPhone 16 Pro,1,1033.31,website,USD,289326.8
+WEB-00475,2026-01-30,Samsung Galaxy A36,1,359.82,website,USD,100749.6
+WEB-00476,2026-01-17,Samsung Galaxy A36,1,344.16,website,USD,96364.8
+WEB-00477,2026-01-17,OnePlus 13,1,906.27,website,USD,253755.6
+WEB-00478,2026-01-23,Google Pixel 9,1,762.85,website,USD,213598.0
+WEB-00479,2026-01-16,iPhone 16,1,800.72,website,USD,224201.6
+WEB-00480,2026-02-02,iPhone 16,1,768.92,website,USD,215297.6
+WEB-00481,2026-03-18,OnePlus 13,1,919.05,website,USD,257334.0
+WEB-00482,2026-02-11,Samsung Galaxy A36,1,361.83,website,USD,101312.4
+WEB-00483,2026-02-21,Samsung Galaxy A56,1,461.24,website,USD,129147.2
+WEB-00484,2026-01-25,Samsung Galaxy A36,1,344.71,website,USD,96518.8
+WEB-00485,2026-02-18,iPhone 16 Pro,3,3071.6,website,USD,860048.0
+WEB-00486,2026-03-27,Samsung Galaxy S25,1,881.6,website,USD,246848.0
+WEB-00487,2026-01-25,Google Pixel 9,1,762.05,website,USD,213374.0
+WEB-00488,2026-02-14,Samsung Galaxy A36,3,1052.99,website,USD,294837.2
+WEB-00489,2026-03-03,Google Pixel 9,1,726.75,website,USD,203490.0
+WEB-00490,2026-01-06,iPhone 16 Pro,1,991.17,website,USD,277527.6
+WEB-00491,2026-03-06,Samsung Galaxy S25 Ultra,3,3687.97,website,USD,1032631.6
+WEB-00492,2026-01-27,Samsung Galaxy S25 Ultra,1,1227.13,website,USD,343596.4
+WEB-00493,2026-03-13,Samsung Galaxy A56,1,445.62,website,USD,124773.6
+WEB-00494,2026-02-04,Samsung Galaxy S25,2,1686.37,website,USD,472183.6
+WEB-00495,2026-01-22,Samsung Galaxy S25,1,847.26,website,USD,237232.8
+WEB-00496,2026-03-26,Google Pixel 9 Pro,1,970.74,website,USD,271807.2
+WEB-00497,2026-03-22,Samsung Galaxy A56,1,436.89,website,USD,122329.2
+WEB-00498,2026-01-11,iPhone 16 Pro,3,2980.06,website,USD,834416.8
+WEB-00499,2026-02-27,Samsung Galaxy S25,3,2505.05,website,USD,701414.0
+WEB-00500,2026-01-17,iPhone 16 Pro,1,1034.45,website,USD,289646.0
