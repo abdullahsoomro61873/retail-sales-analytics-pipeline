@@ -16,4 +16,4 @@ connected to Google BigQuery.
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](dashboard.png)
+![Retail Sales Dashboard](Dashboard.png)
