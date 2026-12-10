@@ -142,7 +142,7 @@ flowchart TD
 
 ## Dashboard Preview
 
-![Retail Sales Analytics Dashboard](Dashboard/Dashboard.png)
+![Retail Sales Analytics Dashboard](dashboard/Dashboard.png)
 
 ## Key Performance Indicators
 
@@ -176,6 +176,11 @@ Values are rounded as displayed in Power BI.
 ```text
 retail-sales-analytics-pipeline/
 │
+├── dashboard/
+│   ├── Dashboard.png
+│   ├── README.md
+│   └── Retail_Sales_Analytics.pbix
+│
 ├── data/
 │   ├── README.md
 │   └── final_retail_transactions.csv
@@ -183,15 +188,10 @@ retail-sales-analytics-pipeline/
 ├── sql/
 │   └── daily_sales_summary.sql
 │
-├── dashboard/
-│   ├── README.md
-│   ├── Retail_Sales_Analytics.pbix
-│   └── dashboard.png
-│
-├── Retail_Transactions_ETL.ipynb
-├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+├── Retail_Transactions_ETL.ipynb
+└── requirements.txt
 ```
 
 ## Installation and Setup
