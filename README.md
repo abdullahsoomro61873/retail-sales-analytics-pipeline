@@ -51,13 +51,88 @@ flowchart TD
     K --> L[Business Insights]
 ```
 
+
 ## Data Sources
 
-| Source | Sales Channel | Original Currency |
-|---|---|---|
-| REST API | Online Platform | USD |
-| CSV File | Physical Store | PKR |
-| Neon PostgreSQL | Website | USD |
+This project extracts retail transactions from three different sources.
+
+### 1. REST API (Online Platform)
+
+- API Endpoint: https://retail-transactions-api.onrender.com/transactions
+- Data Format: JSON
+- Currency: USD
+- Authentication: No API key required in the original implementation.
+
+### 2. CSV Dataset (Physical Store)
+
+- [Original CSV Dataset](https://github.com/SagarChhabriya/data-science/blob/main/datasets/TBD/pos_transactions.csv)
+- [Raw CSV URL](https://raw.githubusercontent.com/SagarChhabriya/data-science/main/datasets/TBD/pos_transactions.csv)
+- Data Format: CSV
+- Currency: PKR
+
+### 3. Neon PostgreSQL (Website)
+
+- Platform: https://neon.tech/
+- Database: PostgreSQL
+- Currency: USD
+- Required Tables:
+  - public.transactions
+  - public.products
+
+The original database credentials are not publicly available.
+
+## Credentials and Environment Setup
+
+### 1. Neon PostgreSQL Configuration
+
+1. Create an account on Neon.
+2. Create a PostgreSQL project or obtain authorized database access.
+3. Click Connect and copy your connection string.
+4. Open the project notebook in Google Colab.
+5. Click the Secrets (key icon) in the left sidebar.
+6. Add a new secret:
+
+| Secret Name | Value |
+|---|---|
+| NEON_CONNECTION_STRING | Your own PostgreSQL connection string |
+
+Enable notebook access for the secret.
+
+Retrieve the connection string securely using Python:
+
+```python
+from google.colab import userdata
+
+connection_string = userdata.get("NEON_CONNECTION_STRING")
+```
+
+### 2. Google BigQuery Configuration
+
+1. Open https://console.cloud.google.com/
+2. Create a Google Cloud project.
+3. Enable the BigQuery API.
+4. Configure the required BigQuery permissions.
+5. Replace the project ID in the notebook with your own project ID.
+6. Authenticate your Google account in Colab.
+
+```python
+from google.colab import auth
+auth.authenticate_user()
+```
+
+### 3. Alternative Dataset
+
+If you do not have access to the original Neon PostgreSQL database, you can use the cleaned dataset available in this repository:
+
+[data/final_retail_transactions.csv](data/final_retail_transactions.csv)
+
+This allows you to continue with the BigQuery and Power BI phases without accessing the original database.
+
+## Security Notice
+
+For security reasons, database passwords, connection strings containing credentials, API keys and authentication tokens are not included in this repository.
+
+Users must configure their own authorized credentials before executing the pipeline.
 
 ## Phase 1: ETL Pipeline
 
