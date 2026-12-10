@@ -13,3 +13,7 @@ connected to Google BigQuery.
 - Revenue by Product
 - Revenue by Sales Channel
 - Interactive Date and Sales Channel Slicers
+
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
